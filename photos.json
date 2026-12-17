@@ -1,0 +1,244 @@
+{
+  "photos": [
+    {
+      "id": "placeholder-05",
+      "caption": "A quiet moment before rolling",
+      "location": "Vancouver, Canada",
+      "src": "images/placeholder-05.svg",
+      "srcset": [],
+      "width": 1920,
+      "height": 2400,
+      "color": "#1d0f0c"
+    },
+    {
+      "id": "placeholder-03",
+      "caption": "Gaffer adjusting a practical before the night exterior",
+      "location": "Hamilton, Canada",
+      "src": "images/placeholder-03.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1600,
+      "color": "#19191a"
+    },
+    {
+      "id": "placeholder-01",
+      "caption": "Director and DP lining up the opening shot",
+      "location": "Toronto, Canada",
+      "src": "images/placeholder-01.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1600,
+      "color": "#1d140d"
+    },
+    {
+      "id": "placeholder-02",
+      "caption": "Lead artist between takes in the makeup chair",
+      "location": "Toronto, Canada",
+      "src": "images/placeholder-02.svg",
+      "srcset": [],
+      "width": 1600,
+      "height": 2400,
+      "color": "#1c150b"
+    },
+    {
+      "id": "placeholder-04",
+      "caption": "Crew resetting on the dolly track",
+      "location": "Montréal, Canada",
+      "src": "images/placeholder-04.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1350,
+      "color": "#1a0e18"
+    },
+    {
+      "id": "placeholder-06",
+      "caption": "Playback check at video village",
+      "location": "Vancouver, Canada",
+      "src": "images/placeholder-06.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1600,
+      "color": "#0d1719"
+    },
+    {
+      "id": "placeholder-07",
+      "caption": "The full set under sodium streetlight",
+      "location": "Los Angeles, United States",
+      "src": "images/placeholder-07.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1004,
+      "color": "#12161d"
+    },
+    {
+      "id": "placeholder-08",
+      "caption": "Choreographer running the bridge one more time",
+      "location": "Toronto, Canada",
+      "src": "images/placeholder-08.svg",
+      "srcset": [],
+      "width": 1600,
+      "height": 2400,
+      "color": "#0d1719"
+    },
+    {
+      "id": "placeholder-09",
+      "caption": "Smoke and haze, first pass",
+      "location": "Mexico City, Mexico",
+      "src": "images/placeholder-09.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1600,
+      "color": "#12161d"
+    },
+    {
+      "id": "placeholder-10",
+      "caption": "1st AC pulling focus on a handheld move",
+      "location": "Toronto, Canada",
+      "src": "images/placeholder-10.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1600,
+      "color": "#1d140d"
+    },
+    {
+      "id": "placeholder-11",
+      "caption": "Artist portrait on the backlot",
+      "location": "Atlanta, United States",
+      "src": "images/placeholder-11.svg",
+      "srcset": [],
+      "width": 1920,
+      "height": 2400,
+      "color": "#1c150b"
+    },
+    {
+      "id": "placeholder-12",
+      "caption": "Camera car prep at golden hour",
+      "location": "Picton, Canada",
+      "src": "images/placeholder-12.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1350,
+      "color": "#19191a"
+    },
+    {
+      "id": "placeholder-13",
+      "caption": "Slate in, take four",
+      "location": "Toronto, Canada",
+      "src": "images/placeholder-13.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1600,
+      "color": "#1a0e18"
+    },
+    {
+      "id": "placeholder-14",
+      "caption": "Wardrobe final looks",
+      "location": "London, United Kingdom",
+      "src": "images/placeholder-14.svg",
+      "srcset": [],
+      "width": 1600,
+      "height": 2400,
+      "color": "#1d0f0c"
+    },
+    {
+      "id": "placeholder-15",
+      "caption": "Night exterior, rain towers on",
+      "location": "Toronto, Canada",
+      "src": "images/placeholder-15.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1004,
+      "color": "#1a0e18"
+    },
+    {
+      "id": "placeholder-16",
+      "caption": "Director giving notes to the cast",
+      "location": "Montréal, Canada",
+      "src": "images/placeholder-16.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1600,
+      "color": "#1d0f0c"
+    },
+    {
+      "id": "placeholder-17",
+      "caption": "Soundcheck before the performance pass",
+      "location": "Toronto, Canada",
+      "src": "images/placeholder-17.svg",
+      "srcset": [],
+      "width": 1920,
+      "height": 2400,
+      "color": "#0d1719"
+    },
+    {
+      "id": "placeholder-18",
+      "caption": "Grip team building the overhead",
+      "location": "Vancouver, Canada",
+      "src": "images/placeholder-18.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1600,
+      "color": "#12161d"
+    },
+    {
+      "id": "placeholder-19",
+      "caption": "Last looks",
+      "location": "Toronto, Canada",
+      "src": "images/placeholder-19.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1350,
+      "color": "#1d140d"
+    },
+    {
+      "id": "placeholder-20",
+      "caption": "Reviewing the call sheet at crew call",
+      "location": "Hamilton, Canada",
+      "src": "images/placeholder-20.svg",
+      "srcset": [],
+      "width": 1600,
+      "height": 2400,
+      "color": "#1c150b"
+    },
+    {
+      "id": "placeholder-21",
+      "caption": "Steadicam rehearsal through the hallway",
+      "location": "Toronto, Canada",
+      "src": "images/placeholder-21.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1600,
+      "color": "#19191a"
+    },
+    {
+      "id": "placeholder-22",
+      "caption": "Neon practicals on the club set",
+      "location": "Berlin, Germany",
+      "src": "images/placeholder-22.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1600,
+      "color": "#1c150b"
+    },
+    {
+      "id": "placeholder-23",
+      "caption": "Talent sharing a laugh with the crew",
+      "location": "Toronto, Canada",
+      "src": "images/placeholder-23.svg",
+      "srcset": [],
+      "width": 1920,
+      "height": 2400,
+      "color": "#19191a"
+    },
+    {
+      "id": "placeholder-24",
+      "caption": "That's a wrap",
+      "location": "Toronto, Canada",
+      "src": "images/placeholder-24.svg",
+      "srcset": [],
+      "width": 2400,
+      "height": 1600,
+      "color": "#1a0e18"
+    }
+  ]
+}

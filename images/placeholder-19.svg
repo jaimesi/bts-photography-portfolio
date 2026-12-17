@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1350" width="2400" height="1350">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d140d"/><stop offset="1" stop-color="#0a0807"/></linearGradient>
+<radialGradient id="glow" cx="1628.9" cy="283.1" r="1364.1" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e3a560" stop-opacity=".5"/><stop offset=".4" stop-color="#e3a560" stop-opacity=".12"/><stop offset="1" stop-color="#e3a560" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3a560" stop-opacity=".16"/><stop offset="1" stop-color="#e3a560" stop-opacity="0"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#e3a560" stop-opacity=".75"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="2400" height="1350" fill="url(#bg)"/>
+<rect width="2400" height="1350" fill="url(#glow)"/>
+<polygon points="1789.4,0 1885.4,0 2365.4,1053 1309.4,1053" fill="url(#beam)"/>
+<rect y="1053" width="2400" height="297" fill="#000" opacity=".38"/>
+<line x1="0" y1="1053" x2="2400" y2="1053" stroke="#e3a560" stroke-opacity=".12" stroke-width="2"/>
+<g stroke="#050404" stroke-width="8.1" stroke-linecap="round" opacity=".92"><line x1="2122.1" y1="541.8" x2="2122.1" y2="972"/><line x1="2122.1" y1="972" x2="2033" y2="1053"/><line x1="2122.1" y1="972" x2="2211.2" y2="1053"/><line x1="2122.1" y1="972" x2="2134.2" y2="1073.3"/></g><circle cx="2122.1" cy="487.5" r="67.4" fill="#050404"/><circle cx="2122.1" cy="487.5" r="39.1" fill="#e3a560" opacity=".85"/>
+<rect width="2400" height="1350" fill="url(#vig)"/>
+<rect width="2400" height="1350" filter="url(#grain)" opacity=".07"/>
+<text x="96" y="1282.5" font-family="ui-monospace, Menlo, monospace" font-size="28.4" letter-spacing="7.1" fill="#fff" fill-opacity=".32">PLACEHOLDER 19</text>
+<text x="2304" y="1282.5" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="28.4" letter-spacing="4.3" fill="#fff" fill-opacity=".22">16:9</text>
+</svg>

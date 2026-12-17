@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1600" width="2400" height="1600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0e18"/><stop offset="1" stop-color="#09070a"/></linearGradient>
+<radialGradient id="glow" cx="1766.8" cy="703.2" r="1238.2" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#cf6493" stop-opacity=".5"/><stop offset=".4" stop-color="#cf6493" stop-opacity=".12"/><stop offset="1" stop-color="#cf6493" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cf6493" stop-opacity=".16"/><stop offset="1" stop-color="#cf6493" stop-opacity="0"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#cf6493" stop-opacity=".75"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="2400" height="1600" fill="url(#bg)"/>
+<rect width="2400" height="1600" fill="url(#glow)"/>
+<polygon points="1182.1,0 1278.1,0 1758.1,1233.6 702.1,1233.6" fill="url(#beam)"/>
+<rect y="1233.6" width="2400" height="366.4" fill="#000" opacity=".38"/>
+<line x1="0" y1="1233.6" x2="2400" y2="1233.6" stroke="#cf6493" stroke-opacity=".12" stroke-width="2"/>
+<g stroke="#050404" stroke-width="9.6" stroke-linecap="round" opacity=".92"><line x1="1127" y1="320.2" x2="1127" y2="1137.6"/><line x1="1127" y1="1137.6" x2="1021.4" y2="1233.6"/><line x1="1127" y1="1137.6" x2="1232.6" y2="1233.6"/><line x1="1127" y1="1137.6" x2="1141.4" y2="1257.6"/></g><rect x="964.5" y="113.4" width="325" height="221.6" fill="url(#panel)" stroke="#050404" stroke-width="17.7"/>
+<g stroke="#050404" stroke-width="9.6" stroke-linecap="round" opacity=".92"><line x1="998.9" y1="519" x2="998.9" y2="1137.6"/><line x1="998.9" y1="1137.6" x2="893.3" y2="1233.6"/><line x1="998.9" y1="1137.6" x2="1104.5" y2="1233.6"/><line x1="998.9" y1="1137.6" x2="1013.3" y2="1257.6"/></g><circle cx="998.9" cy="472.5" r="57.7" fill="#050404"/><circle cx="998.9" cy="472.5" r="33.5" fill="#cf6493" opacity=".85"/>
+<rect width="2400" height="1600" fill="url(#vig)"/>
+<rect width="2400" height="1600" filter="url(#grain)" opacity=".07"/>
+<text x="96" y="1520" font-family="ui-monospace, Menlo, monospace" font-size="33.6" letter-spacing="8.4" fill="#fff" fill-opacity=".32">PLACEHOLDER 24</text>
+<text x="2304" y="1520" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="33.6" letter-spacing="5" fill="#fff" fill-opacity=".22">3:2</text>
+</svg>

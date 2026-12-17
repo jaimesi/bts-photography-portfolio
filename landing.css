@@ -1,0 +1,85 @@
+/* ---------- Landing page ---------- */
+.landing { display: none; }
+
+html.has-landing { overflow: hidden; scrollbar-gutter: auto; }
+html.landing-leaving { overflow: hidden; scrollbar-gutter: stable; }
+html.landing-leaving main { will-change: transform; }
+html.landing-focusing main { height: 125vh; overflow: hidden; }
+
+.has-landing .landing {
+  position: fixed; inset: 0; z-index: 300;
+  display: block;
+  overflow: hidden;
+  background: var(--bg);
+  overscroll-behavior: none;
+  touch-action: pinch-zoom;
+}
+.landing:focus { outline: none; }
+.has-landing .landing.is-leaving { background: transparent; }
+.landing.is-leaving .landing-copy { pointer-events: none; }
+
+.landing-media { position: absolute; inset: 0; overflow: hidden; background: var(--bg); will-change: transform; }
+.landing-media img { position: absolute; max-width: none; object-fit: cover; opacity: 0; transition: opacity 0.7s var(--ease); }
+.landing-media img.is-loaded { opacity: 1; }
+/* Soft shade behind the text, so it stays readable on any photo */
+.landing-media::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(100deg, rgba(12, 9, 7, 0.62) 0%, rgba(12, 9, 7, 0.36) 28%, rgba(12, 9, 7, 0) 52%);
+}
+.landing-iris { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+
+.landing-copy {
+  position: absolute;
+  left: max(var(--pad), 6vw, env(safe-area-inset-left));
+  top: 11vh;
+  color: #f6f1e9;
+}
+.landing-title {
+  margin: 0;
+  font: 400 clamp(52px, min(8vw, 14vh), 168px)/0.95 var(--serif);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.landing-role {
+  margin: clamp(10px, 2vh, 22px) 0 clamp(18px, 3.6vh, 40px);
+  font-size: clamp(11px, 0.95vw, 16px); line-height: 1.7; letter-spacing: 0.18em; text-transform: uppercase;
+}
+.landing-role span { display: block; }
+.landing-enter {
+  display: inline-flex; align-items: center; gap: 14px;
+  min-height: 48px; padding: 12px 26px;
+  border: 1px solid rgba(246, 241, 233, 0.7); border-radius: 999px;
+  background: rgba(15, 15, 14, 0.28);
+  color: inherit;
+  font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+.landing-enter:hover { background: var(--fg); color: var(--bg); }
+
+/* Upright screens: the text sits at the top left, clear of the lens */
+@media (max-aspect-ratio: 1/1) {
+  .landing-media::after {
+    background: linear-gradient(to bottom, rgba(12, 9, 7, 0.66) 0%, rgba(12, 9, 7, 0.42) 28%, rgba(12, 9, 7, 0) 50%);
+  }
+  .landing-copy {
+    top: calc(5vh + env(safe-area-inset-top, 0px));
+    left: calc(var(--pad) + 8px);
+  }
+  .landing-title { font-size: clamp(48px, min(17vw, 10vh), 124px); }
+}
+
+/* Phones held sideways: tighter, to stay above the lens */
+@media (max-height: 500px) and (min-aspect-ratio: 1001/1000) {
+  .landing-copy { top: 4vh; }
+  .landing-title { font-size: 12vh; }
+  .landing-role { margin: 1.5vh 0 2.5vh; line-height: 1.5; }
+  .landing-enter { min-height: 44px; padding-top: 8px; padding-bottom: 8px; }
+}
+/* The smallest phones: a slightly narrower button */
+@media (max-width: 359px), (max-height: 340px) {
+  .landing-enter { padding-left: 16px; padding-right: 16px; gap: 10px; letter-spacing: 0.1em; }
+}
+
+.reduce-motion .landing-media img { transition: none; }
+.reduce-motion .landing .rec { animation: none; }

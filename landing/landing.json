@@ -1,0 +1,26 @@
+{
+  "animation": "slide-up",
+  "focus": {
+    "x": 0.345,
+    "y": 0.745
+  },
+  "photo": {
+    "src": "landing/landing-p261216-d7355a-1600.jpg",
+    "srcset": [
+      {
+        "w": 800,
+        "src": "landing/landing-p261216-d7355a-800.jpg"
+      },
+      {
+        "w": 1600,
+        "src": "landing/landing-p261216-d7355a-1600.jpg"
+      },
+      {
+        "w": 2000,
+        "src": "landing/landing-p261216-d7355a-2000.jpg"
+      }
+    ],
+    "width": 2000,
+    "height": 1333
+  }
+}

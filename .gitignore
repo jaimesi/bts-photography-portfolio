@@ -1,0 +1,17 @@
+# Publish only the website. Everything else stays on this Mac.
+/*
+!/.gitignore
+!/.nojekyll
+!/CNAME
+!/index.html
+!/styles.css
+!/main.js
+!/landing.css
+!/landing.js
+!/photos.json
+!/images/
+!/landing/
+!/assets/
+
+.DS_Store
+*.tmp
